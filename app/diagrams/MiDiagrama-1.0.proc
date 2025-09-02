@@ -8,7 +8,7 @@
           <dynamicDescription xmi:type="expression:Expression" xmi:id="__GepUogYEfCK353YLp9qSA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="__GepU4gYEfCK353YLp9qSA" name="" content="" returnTypeFixed="true"/>
         </elements>
-        <elements xmi:type="process:Task" xmi:id="__GepVIgYEfCK353YLp9qSA" name="Tarea1" incoming="__GepZYgYEfCK353YLp9qSA" overrideActorsOfTheLane="false">
+        <elements xmi:type="process:Task" xmi:id="__GepVIgYEfCK353YLp9qSA" name="Tarea1" outgoing="_R1BUoIgwEfCZdadFX9gjPA" incoming="__GepZYgYEfCK353YLp9qSA" overrideActorsOfTheLane="false">
           <dynamicLabel xmi:type="expression:Expression" xmi:id="__GepVYgYEfCK353YLp9qSA" name="" content="" returnTypeFixed="true"/>
           <dynamicDescription xmi:type="expression:Expression" xmi:id="__GepVogYEfCK353YLp9qSA" name="" content="" returnTypeFixed="true"/>
           <stepSummary xmi:type="expression:Expression" xmi:id="__GepV4gYEfCK353YLp9qSA" name="" content="" returnTypeFixed="true"/>
@@ -23,6 +23,11 @@
           <contract xmi:type="process:Contract" xmi:id="__GepX4gYEfCK353YLp9qSA"/>
           <expectedDuration xmi:type="expression:Expression" xmi:id="__GepYIgYEfCK353YLp9qSA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
         </elements>
+        <elements xmi:type="process:IntermediateThrowMessageEvent" xmi:id="_QgRvQIgwEfCZdadFX9gjPA" name="Mensaje1" incoming="_R1BUoIgwEfCZdadFX9gjPA">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_QgULgIgwEfCZdadFX9gjPA" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_QgTkcIgwEfCZdadFX9gjPA" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_QgULgYgwEfCZdadFX9gjPA" name="" content="" returnTypeFixed="true"/>
+        </elements>
       </elements>
       <formMapping xmi:type="process:FormMapping" xmi:id="__GepYYgYEfCK353YLp9qSA">
         <targetForm xmi:type="expression:Expression" xmi:id="__GepYogYEfCK353YLp9qSA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
@@ -33,6 +38,10 @@
       <connections xmi:type="process:SequenceFlow" xmi:id="__GepZYgYEfCK353YLp9qSA" target="__GepVIgYEfCK353YLp9qSA" source="__GepUIgYEfCK353YLp9qSA">
         <decisionTable xmi:type="decision:DecisionTable" xmi:id="__GepZogYEfCK353YLp9qSA"/>
         <condition xmi:type="expression:Expression" xmi:id="__GepZ4gYEfCK353YLp9qSA" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_R1BUoIgwEfCZdadFX9gjPA" target="_QgRvQIgwEfCZdadFX9gjPA" source="__GepVIgYEfCK353YLp9qSA">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_R1CiwIgwEfCZdadFX9gjPA"/>
+        <condition xmi:type="expression:Expression" xmi:id="_R1CiwYgwEfCZdadFX9gjPA" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
       </connections>
       <actors xmi:type="process:Actor" xmi:id="__GepaIgYEfCK353YLp9qSA" documentation="Este es un ejemplo de actor que está mapeado a cualquier usuario de la organización ACME" name="Employee actor" initiator="true"/>
       <contract xmi:type="process:Contract" xmi:id="__GepaYgYEfCK353YLp9qSA"/>
@@ -76,13 +85,19 @@
           <children xmi:type="notation:DecorationNode" xmi:id="__GfQZIgYEfCK353YLp9qSA" type="7002">
             <children xmi:type="notation:Shape" xmi:id="__GfQZYgYEfCK353YLp9qSA" type="3005" element="__GepVIgYEfCK353YLp9qSA" fontName=".AppleSystemUIFont" fillColor="14334392" lineColor="10710316">
               <children xmi:type="notation:DecorationNode" xmi:id="__GfQZogYEfCK353YLp9qSA" type="5005"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__GfQZ4gYEfCK353YLp9qSA" x="160" y="60"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__GfQZ4gYEfCK353YLp9qSA" x="147" y="68"/>
             </children>
             <children xmi:type="notation:Shape" xmi:id="__GfQaIgYEfCK353YLp9qSA" type="3002" element="__GepUIgYEfCK353YLp9qSA" fontName=".AppleSystemUIFont">
               <children xmi:type="notation:DecorationNode" xmi:id="__GfQaYgYEfCK353YLp9qSA" type="5024">
                 <layoutConstraint xmi:type="notation:Location" xmi:id="__GfQaogYEfCK353YLp9qSA" y="5"/>
               </children>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="__GfQa4gYEfCK353YLp9qSA" x="60" y="68"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_Qga5MIgwEfCZdadFX9gjPA" type="3014" element="_QgRvQIgwEfCZdadFX9gjPA" fontName=".AppleSystemUIFont">
+              <children xmi:type="notation:DecorationNode" xmi:id="_QgfxsIgwEfCZdadFX9gjPA" type="5030">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_QgfxsYgwEfCZdadFX9gjPA" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QgbgQIgwEfCZdadFX9gjPA" x="315" y="54"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="__GfQbIgYEfCK353YLp9qSA"/>
@@ -105,6 +120,14 @@
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="__GfQeogYEfCK353YLp9qSA" fontName=".AppleSystemUIFont"/>
       <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__GfQe4gYEfCK353YLp9qSA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_R1Dw4IgwEfCZdadFX9gjPA" type="4001" element="_R1BUoIgwEfCZdadFX9gjPA" source="__GfQZYgYEfCK353YLp9qSA" target="_Qga5MIgwEfCZdadFX9gjPA" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_R1E_AIgwEfCZdadFX9gjPA" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_R1E_AYgwEfCZdadFX9gjPA" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_R1EX8IgwEfCZdadFX9gjPA" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_R1EX8YgwEfCZdadFX9gjPA" points="[0, 0, -97, -18]$[92, 3, -5, -15]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_R1OI8IgwEfCZdadFX9gjPA" id="(1.0,0.56)"/>
     </edges>
   </notation:Diagram>
 </xmi:XMI>
